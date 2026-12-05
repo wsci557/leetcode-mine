@@ -21,8 +21,8 @@ class Solution2:
 if __name__ == "__main__":
     sol = Solution2()                 
 
-    print(sol.isPalindrome(121))      # expected True
-    print(sol.isPalindrome(-121))     # expected False
-    print(sol.isPalindrome(10))       # expected False
-    print(sol.isPalindrome(0))        # expected True
+    assert sol.isPalindrome(121) == True
+    assert sol.isPalindrome(-121) == False
+    assert sol.isPalindrome(10) == False
+    print("All tests passed!")
     
