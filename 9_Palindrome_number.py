@@ -1,16 +1,16 @@
-#with turning it to string
+"""with turning it to string"""
 class Solution1:
     def isPalindrome(self, x: int) -> bool:
         s = str(x)
         return s == s[::-1]
     
-#without turning it to string
+"""without turning it to string"""
+"""the idea -> % division by 10 to get last number and adding it into a new value .""" 
 class Solution2:
     def isPalindrome(self, x: int) -> bool:
         #edge case of <0
         if x< 0:
             return False
-#the idea -> % division by 10 to get last number and adding it into a new value . 
         reversed_num = 0 
         copy_x = x
         while x > 0:
@@ -25,3 +25,4 @@ if __name__ == "__main__":
     print(sol.isPalindrome(-121))     # expected False
     print(sol.isPalindrome(10))       # expected False
     print(sol.isPalindrome(0))        # expected True
+    
